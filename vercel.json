@@ -6,6 +6,12 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.zinzly.com" }],
+      "destination": "https://zinzly.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.zinzly.com" }],
       "destination": "https://zinzly.com/:path*",
